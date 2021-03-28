@@ -1,0 +1,1 @@
+[Cách kết nối firestore](https://firebase.google.com/docs/firestore/quickstart#java)
